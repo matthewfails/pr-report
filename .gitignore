@@ -1,0 +1,2 @@
+# The global gitignore excludes *.png; this site needs its images
+!*.png
